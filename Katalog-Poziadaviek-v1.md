@@ -1,0 +1,1 @@
+[Katalog poziadaviek (google drive)](https://docs.google.com/document/d/1lKtAC96wwgI5ZRBs47OFIIjCaZa3X4yFj0fL6nq5jbY/edit?usp=sharing)
